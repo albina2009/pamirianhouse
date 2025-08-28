@@ -40,7 +40,7 @@
 
     <!-- card 1 -->
     <div class="p-4 max-w-sm">
-      <div class="flex rounded-lg h-full dark:bg-gray-800 bg-amber-800 p-8 flex-col">
+      <div class="flex rounded-lg h-full  bg-amber-800 p-8 flex-col">
         <div class="flex items-center mb-3">
           <div
               class="w-8 h-8 mr-3 inline-flex items-center justify-center rounded-full bg-amber-700 text-white flex-shrink-0">
@@ -151,7 +151,7 @@
 
 
   <div class="bg-amber dark:bg-amber flex justify-center items-center w-screen  -mt-1-">
-    <div class="border shadow-amber shadow-md max-w-2xl p-6 rounded-lg dark:bg-gray-700 dark:text-amber-750">
+    <div class="border shadow-amber shadow-md max-w-2xl p-6 rounded-lg  dark:text-amber-750">
       <h1 class="text-5xl font-bold font-extrabold py-3 text-amber-900">Three facts about Pamirian house</h1>
       <ul class="list-disc text-lg px-6 text-500">
         <li> Built for Super Cold: It has super thick walls (made of stone, mud, and wood) and a special roof design that keeps it very warm inside, even when it's freezing cold in the mountains..</li>
